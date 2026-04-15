@@ -1,0 +1,123 @@
+.todays-sales {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.todays-sales-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.todays-sales-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.todays-sales-header p {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+.export-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.export-btn:hover {
+  border-color: #7c5cfc;
+  color: #7c5cfc;
+}
+
+.sales-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.sale-card {
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.sale-card:nth-child(1) {
+  background: #fef3f2;
+}
+
+.sale-card:nth-child(2) {
+  background: #fef9ee;
+}
+
+.sale-card:nth-child(3) {
+  background: #ecfdf5;
+}
+
+.sale-card:nth-child(4) {
+  background: #eff6ff;
+}
+
+.sale-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  font-size: 18px;
+}
+
+.sale-card:nth-child(1) .sale-card-icon {
+  background: #fca5a5;
+  color: #dc2626;
+}
+
+.sale-card:nth-child(2) .sale-card-icon {
+  background: #fdba74;
+  color: #ea580c;
+}
+
+.sale-card:nth-child(3) .sale-card-icon {
+  background: #86efac;
+  color: #16a34a;
+}
+
+.sale-card:nth-child(4) .sale-card-icon {
+  background: #93c5fd;
+  color: #2563eb;
+}
+
+.sale-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.sale-card .label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.sale-card .change {
+  font-size: 11px;
+  color: #22c55e;
+  font-weight: 500;
+}

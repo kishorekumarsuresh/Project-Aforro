@@ -1,0 +1,77 @@
+.sign-in-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px;
+  background: #f4f5fa;
+}
+
+.sign-in-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 48px 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+}
+
+.sign-in-logo {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #7c5cfc, #a78bfa);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 24px;
+  margin: 0 auto 24px;
+}
+
+.sign-in-card h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.sign-in-card .subtitle {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 28px;
+}
+
+.sign-in-card .lock-icon {
+  display: block;
+  font-size: 48px;
+  color: #7c5cfc;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.sign-in-btn {
+  width: 100%;
+  padding: 14px 24px;
+  background: #7c5cfc;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 4px 14px rgba(124, 92, 252, 0.35);
+}
+
+.sign-in-btn:hover {
+  background: #6c47f5;
+  transform: translateY(-1px);
+}
+
+.sign-in-btn:active {
+  transform: translateY(0);
+}

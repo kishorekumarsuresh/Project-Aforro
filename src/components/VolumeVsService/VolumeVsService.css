@@ -1,0 +1,88 @@
+.volume-service {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.volume-service h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+  align-self: flex-start;
+}
+
+.volume-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.volume-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.volume-legend-btn {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: opacity 0.2s, background 0.15s;
+}
+
+.volume-legend-btn:hover {
+  background: #f9fafb;
+}
+
+.volume-legend-inactive {
+  opacity: 0.35;
+}
+
+.volume-legend-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.volume-val-inactive {
+  opacity: 0.35;
+}
+
+.volume-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.volume-legend-label {
+  color: #6b7280;
+}
+
+.volume-legend-separator {
+  width: 1px;
+  height: 16px;
+  background: #e5e7eb;
+}
+
+.volume-values {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 4px;
+}
+
+.volume-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
